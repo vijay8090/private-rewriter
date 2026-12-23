@@ -1,0 +1,13 @@
+{
+  "name": "private-rewriter",
+  "version": "0.1.0",
+  "description": "Rewrite text with the AI built into desktop Chrome (Prompt API, Gemini Nano). No API key, no server.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Vijay Anbu",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "python3 -m http.server 8000"
+  },
+  "engines": { "node": ">=20" }
+}
